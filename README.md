@@ -249,7 +249,7 @@ A curated list of awesome things related to [docsify](https://docsify.js.org)
 * [docsify-plugin-page-history](https://github.com/simochee/docsify-plugin-page-history) ⭐ 5 | 🐛 0 | 🌐 JavaScript | 📅 2024-01-31 - A plugin for per-by-page history.
 * [docsify-breadcrumb](https://github.com/FranCarstens/docsify-breadcrumb) ⭐ 5 | 🐛 2 | 🌐 JavaScript | 📅 2024-10-18 - Add a customizable breadcrumb to the top of each page.
 * [docsify-shiki](https://github.com/simochee/docsify-shiki) ⭐ 5 | 🐛 0 | 🌐 JavaScript | 📅 2025-01-19 - Replace syntax highlighting with Shiki.
-* [docsify-interactive-checkboxes](https://github.com/andreferra/docsify-plugin-interactive-checkboxes) ⭐ 5 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-10 - Transform markdown checkboxes into interactive, persistent task lists with localStorage integration.
+* [docsify-interactive-checkboxes](https://github.com/andreferra/docsify-plugin-interactive-checkboxes) ⭐ 5 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-28 - Transform markdown checkboxes into interactive, persistent task lists with localStorage integration.
 * [docsify-Phaser](https://github.com/luisalvesmartins/docsifyPhaser) ⭐ 4 | 🐛 0 | 🌐 JavaScript | 📅 2019-12-28 - Enable [Phaser](http://phaser.io) code inside a docsify page.
 * [docsify-codeblock-iframe](https://github.com/HerbertHe/docsify-codeblock-iframe) ⭐ 4 | 🐛 0 | 📅 2021-02-07 - A plugin to provide markdown extra codeblock-iframe syntax support for docsify, just for supporting iframe rendering securely. @HerbertHe.
 * [docsify-giscus](https://github.com/mg0324/docsify-giscus) ⭐ 4 | 🐛 0 | 🌐 JavaScript | 📅 2024-03-03 - A docsify plugin to support giscus reviews.
@@ -309,8 +309,8 @@ A curated list of awesome things related to [docsify](https://docsify.js.org)
 
 ## Enterprise Usage
 
-* Microsoft - [Web-Dev-For-Beginners](https://github.com/microsoft/Web-Dev-For-Beginners) ⭐ 97,181 | 🐛 159 | 🌐 JavaScript | 📅 2026-11-18 - 24 Lessons, 12 Weeks, Get Started as a Web Developer.
-* Microsoft - [AI-For-Beginners](https://github.com/microsoft/ai-for-beginners) ⭐ 71,314 | 🐛 12 | 🌐 Jupyter Notebook | 📅 2026-11-15 - 24 Lessons, 12-Weeks, Curriculum All About Artificial Intelligence For Beginners.
+* Microsoft - [Web-Dev-For-Beginners](https://github.com/microsoft/Web-Dev-For-Beginners) ⭐ 97,190 | 🐛 159 | 🌐 JavaScript | 📅 2026-11-18 - 24 Lessons, 12 Weeks, Get Started as a Web Developer.
+* Microsoft - [AI-For-Beginners](https://github.com/microsoft/ai-for-beginners) ⭐ 71,343 | 🐛 12 | 🌐 Jupyter Notebook | 📅 2026-11-15 - 24 Lessons, 12-Weeks, Curriculum All About Artificial Intelligence For Beginners.
 * Eleme - [vue-amap](https://elemefe.github.io/vue-amap/#/) - A Map Component Library Base on Vue 2.x and Gaode Map.
 * Alibaba - [weex-ui](https://apache.github.io/incubator-weex-ui/#/)
 * UCWeb - [UC 开放平台文档中心](http://doc.open-uc.cn)
@@ -334,4 +334,4 @@ A curated list of awesome things related to [docsify](https://docsify.js.org)
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
