@@ -85,7 +85,7 @@
             "open_issues": 8,
             "owner": "julien-boudry",
             "repo": "Condorcet",
-            "stars": 130,
+            "stars": 129,
             "topics": [
               "alternative-vote",
               "borda-count",
@@ -2991,10 +2991,10 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-11-18T01:50:01Z",
-            "open_issues": 159,
+            "open_issues": 160,
             "owner": "microsoft",
             "repo": "Web-Dev-For-Beginners",
-            "stars": 97190,
+            "stars": 97197,
             "topics": [
               "css",
               "curriculum",
@@ -3024,7 +3024,7 @@
             "open_issues": 12,
             "owner": "microsoft",
             "repo": "AI-For-Beginners",
-            "stars": 71343,
+            "stars": 71384,
             "topics": [
               "ai",
               "artificial-intelligence",
@@ -3045,7 +3045,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T00:10:46.546Z",
+    "last_updated": "2026-11-30T00:59:47.511Z",
     "original_repository_info": {
       "archived": false,
       "description": "💖 A curated list of awesome things related to docsify",
