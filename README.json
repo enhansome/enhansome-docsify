@@ -2994,7 +2994,7 @@
             "open_issues": 160,
             "owner": "microsoft",
             "repo": "Web-Dev-For-Beginners",
-            "stars": 97197,
+            "stars": 97205,
             "topics": [
               "css",
               "curriculum",
@@ -3021,10 +3021,10 @@
             "language": "Jupyter Notebook",
             "license": "MIT",
             "last_commit": "2026-11-15T19:46:34Z",
-            "open_issues": 12,
+            "open_issues": 13,
             "owner": "microsoft",
             "repo": "AI-For-Beginners",
-            "stars": 71384,
+            "stars": 71451,
             "topics": [
               "ai",
               "artificial-intelligence",
@@ -3045,7 +3045,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T00:59:47.511Z",
+    "last_updated": "2026-12-01T08:47:43.735Z",
     "original_repository_info": {
       "archived": false,
       "description": "💖 A curated list of awesome things related to docsify",
