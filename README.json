@@ -1809,8 +1809,8 @@
             "id": 284264657,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-01T12:36:10Z",
-            "open_issues": 0,
+            "last_commit": "2026-12-01T10:44:08Z",
+            "open_issues": 1,
             "owner": "X-Ryl669",
             "repo": "docsify-gltfexplorer",
             "stars": 6,
@@ -2990,11 +2990,11 @@
             "id": 311525798,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-18T01:50:01Z",
-            "open_issues": 160,
+            "last_commit": "2026-12-02T13:48:22Z",
+            "open_issues": 161,
             "owner": "microsoft",
             "repo": "Web-Dev-For-Beginners",
-            "stars": 97205,
+            "stars": 97215,
             "topics": [
               "css",
               "curriculum",
@@ -3024,7 +3024,7 @@
             "open_issues": 13,
             "owner": "microsoft",
             "repo": "AI-For-Beginners",
-            "stars": 71451,
+            "stars": 71506,
             "topics": [
               "ai",
               "artificial-intelligence",
@@ -3045,7 +3045,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T08:47:43.735Z",
+    "last_updated": "2026-12-02T15:23:05.303Z",
     "original_repository_info": {
       "archived": false,
       "description": "💖 A curated list of awesome things related to docsify",
